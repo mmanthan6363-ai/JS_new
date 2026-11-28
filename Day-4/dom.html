@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class="main" id="main">
+        <h1 class="heading" id="heading">Hello Java Script</h1>
+        <h1 class="heading">Lorem ipsum dolor sit amet.</h1>
+        <h1 class="heading">Lorem ipsum dolor sit amet.</h1>
+        <h2>Lorem ipsum dolor sit amet.</h1>
+
+    </div>
+
+    <ul id="a">
+        <li>abc</li>
+    </ul>
+
+    <ul id="ul">
+        <li class="li">Chai</li>
+        <li class="li">Coffee</li>
+        <li class="li">Cococ</li>
+    </ul>
+
+    <script>
+        document.getElementById("heading").style.color="green"
+         document.getElementById("heading").innerHTML="Manthan"
+         document.getElementsByTagName("h2")[0].style.backgroundColor="blue"
+
+         let a=document.getElementsByClassName("heading")
+         let b=Array.from(a)
+        console.log(b)
+         b.forEach(function(li)
+        {
+            li.style.color="yellow"
+        })
+
+
+        let c=document.getElementById("ul")
+        let d=Array.from(document.getElementsByClassName("li"))
+        // console.log(d)
+
+        d.forEach((li)=>(li.style.color="purple"))
+    </script>
+</body>
+</html>
