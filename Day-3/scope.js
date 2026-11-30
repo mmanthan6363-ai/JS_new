@@ -7,7 +7,7 @@ function one(num)
 
 
 
-console.log(hello(7))
+console.log(hello(7)) // error ave becaue variable che aene upper declre karu aetle
 let hello= function (num)
 {
     return num+1

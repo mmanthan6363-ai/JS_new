@@ -11,7 +11,7 @@ let student=
     email:"manthan@gmail.com",
     isLoggedin:true, // boolean
     lastloggedindays:["Monday","Sunday"], // array
-    [mysymbols]:"hi",
+    [mysymbols]:"hi", // Symbols
     greeting:function()  // objetc ni under function
     {
         console.log(`Hello ${this.name}`)

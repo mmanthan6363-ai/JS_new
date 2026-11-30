@@ -88,10 +88,10 @@ let myobject=
 // }
 
 
-// let a=["hello","hi","Manthan"]
+// let a=["hello","hi","Manthan"] 
 
 // for (const key in a) {
-//     console.log(a[key])
+//     console.log(a[key]) // only key kare to to index avse
     
     
 // }

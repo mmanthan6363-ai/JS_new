@@ -35,3 +35,5 @@ do
     console.log(a[b])
     b++;
 }while(b<a.length)
+
+    

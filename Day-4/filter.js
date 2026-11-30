@@ -1,5 +1,31 @@
 //filter only match karva mate use thase
 
+
+let a=[0,1,2,3,4,5]
+
+// let result=a.filter(function(num)
+// {
+//     return num>2
+// })
+
+// arrow function:-
+let result=a.filter((num)=> num>2)
+
+console.log(result)
+
+
+// aa j forEach loop thi karvu hoi to
+
+let b=[]
+
+a.forEach((num)=>
+{
+    if(num>2){
+        b.push(num)
+    }
+})
+console.log(b)
+
 const students = [
     {
         id: 1,

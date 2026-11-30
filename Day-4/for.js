@@ -9,6 +9,14 @@ for(let i=1;i<=10;i++)
     }
 }
 
+let name=["Manthan","Samar","Patel"]
+
+for(let i=0;i<name.length;i++)
+{
+    console.log(name[i])
+}
+
+
 //break
 for (let i=1;i<=10;i++)
 {

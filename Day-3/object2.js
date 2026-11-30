@@ -31,7 +31,7 @@ console.log(student.fullname.userfullname.lastname)
 // let ob1={1:"a",2:"b"}
 // let ob2={3:"c",4:"d"}
 
-// console.log(Object.assign(ob1,ob2)) // assign this j merge thai chhe
+// console.log(Object.assign(ob1,ob2)) // assign thi j merge thai chhe
 
 
 let student1=

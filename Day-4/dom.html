@@ -11,23 +11,40 @@
         <h1 class="heading">Lorem ipsum dolor sit amet.</h1>
         <h1 class="heading">Lorem ipsum dolor sit amet.</h1>
         <h2>Lorem ipsum dolor sit amet.</h1>
+        <p class="para" id="para">hello Samar</p>
+        <p class="para" id="para">hello Samar</p>
 
     </div>
 
     <ul id="a">
         <li>abc</li>
+        <li>xyz</li>
     </ul>
 
-    <ul id="ul">
+    <ul id="sul">
         <li class="li">Chai</li>
         <li class="li">Coffee</li>
         <li class="li">Cococ</li>
     </ul>
 
     <script>
+        document.getElementById("heading") // id thi access kari 
+        // document.getElementById("heading").className
+        // document.getElementById("heading").getAttribute("class") 
+        // document.getElementById("heading").setAttribute("class","h") //set kari value class attribute ni key and value apvani
         document.getElementById("heading").style.color="green"
+        document.getElementById("para").style.backgroundColor="orange"
+        document.getElementById("para").style.padding="20px"
          document.getElementById("heading").innerHTML="Manthan"
          document.getElementsByTagName("h2")[0].style.backgroundColor="blue"
+         document.querySelector("h1")// only page parna pehla h1 tag ne j select kare
+         document.querySelectorAll("h1") // page parna badha h1 tag ne select kare
+         document.querySelector("#heading")// only page parna pehla class nu name haeding hoi tene select kare
+         document.querySelectorAll(".heading") // page parna badha h1 id nu name haeding ne select kare
+
+        //  let myh1=document.querySelectorAll("h1")
+        //  myh1.style.backgroundColor="black" // error because querySelectorAll ae node list chhe aetle aema badha element ni value change ni thase
+
 
          let a=document.getElementsByClassName("heading")
          let b=Array.from(a)
@@ -38,11 +55,18 @@
         })
 
 
-        let c=document.getElementById("ul")
+        let c=document.getElementById("a")
         let d=Array.from(document.getElementsByClassName("li"))
         // console.log(d)
 
         d.forEach((li)=>(li.style.color="purple"))
+
+        let back=document.querySelectorAll(".li")
+        back.forEach(function(value)
+    {
+        value.style.backgroundColor="yellow"
+    })
+
     </script>
 </body>
 </html>
