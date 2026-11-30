@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        form
+        {
+            margin-top: 100px;
+            border: 1px solid black;
+            padding:30px
+        }
+        body
+        {
+            height: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+    </style>
+</head>
+<body>
+    <form action="" id="f">
+
+    
+    Height in C.M
+    <input type="text" id="h" class="h"><br><br>
+
+    weigth in K.G
+    <input type="text" id="kg" class="kg"><br><br>
+
+
+    <input type="submit" value="Calculate">
+    <div id="result"></div>
+    </form>
+</body>
+<script>
+    let form=document.getElementById("f")
+
+    form.addEventListener("submit",function(e)
+{
+    e.preventDefault()
+    let height=parseInt(document.getElementById("h").value)
+    let weight=parseInt(document.getElementById("kg").value)
+    let result=document.getElementById("result")
+
+    console.log(height)
+    console.log(weight)
+
+    if(height=="" || height<0 || isNaN(height))
+{
+    result.innerHTML="Enter height"
+}
+else if (weight=="" || weight<0 || isNaN(weight))
+{
+    result.innerHTML="Enter weight"
+}
+else
+{
+    let r=(weight/((height*height)/10000)).toFixed(2)
+    result.innerHTML=r
+}
+})
+</script>
+</html>

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <!-- <input type="text" class="txt1">
+    <button class="btn" onclick="addli(document.querySelector('.txt1').value)">Insert</button> -->
+
+    <input type="text" class="txt1">
+    <button class="btn" onclick="addli(document.querySelector('.txt1').value)">Insert</button>
+    <ul class="ul1">
+        <li>Java Script</li>
+    </ul>
+</body>
+<script>
+    // function addlist(addli)
+    // {
+    //     let li=document.createElement("li")
+    //     let text=document.createTextNode(addli)
+    //     li.appendChild(text)
+
+    //     document.querySelector("ul").appendChild(li)
+    // }
+
+    // console.log(addlist("c++"))
+
+    // function addlist(add)
+    // {
+    //     let li=document.createElement("li")
+    //     let text=document.createTextNode(add)
+
+    //     li.appendChild(text)
+
+    //     document.querySelector("ul").appendChild(li)
+    // }
+
+    // addlist("c")
+    
+
+    function addli(add)
+    {
+        // console.log(add)
+        let ul=document.querySelector(".ul1")
+        let li=document.createElement("li")
+        let text=document.createTextNode(add)
+
+        li.appendChild(text)
+        ul.appendChild(li)
+    }
+    addli("c")
+
+
+    // Edit
+
+    let li=document.querySelector("li:nth-child(2)")
+    // li.innerHTML="Manthan"
+
+
+    let newli=document.createElement("li")
+    let a=li.textContent="Hi"
+    newli.replaceWith(a)
+
+    //remove
+    let b=document.querySelector("li:last-child")
+    b.remove()
+
+
+</script>
+</html>

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+</body>
+<script>
+    let div=document.createElement("div") // element create laryo
+    console.log(div)
+    div.className="main"
+    // div.id="div1"
+    // div.setAttribute("id","div1")
+    div.id=Math.round(Math.random()*10 +1)
+    div.setAttribute("title","Hello") 
+    // let a=div.innerHTML="Hello JS" // innerHTML/innerText this window par show ni thase
+    div.style.backgroundColor="green"
+
+    // window par show karva mate:-
+    let a=document.createTextNode("Hello")
+
+    div.appendChild(a)
+    document.body.appendChild(div)
+
+    let b=document.createTextNode("Manthan")
+    div.appendChild(b)
+    document.body.appendChild(div)
+</script>
+</html>

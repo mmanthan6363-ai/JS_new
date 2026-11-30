@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        h2{
+            margin-top: 250px;
+        }
+        .main
+        {
+            height: 30px;
+            width: 150px;
+            background-color: aqua;
+            color:black;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            
+            
+        }
+        body
+        {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            
+        }
+    </style>
+</head>
+<body onload="timeshow()">
+    <h2>Current time</h2>
+    <div class="main" id="main">
+    
+    </div>
+</body>
+<script>
+    let t=document.getElementById("main")
+    
+    function timeshow()
+    {
+        let t1=new Date()
+        t.innerHTML=t1.toLocaleTimeString()
+    }
+
+    setInterval(timeshow,1000)
+    
+    
+
+    
+</script>
+</html>

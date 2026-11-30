@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background-color: black;
+            color:white;
+            
+        }
+        .main
+        {
+            height: 200px;
+            width: 300px;
+            background-color: aqua;
+            margin-top: 100px;
+            margin-left: 30px;
+        }
+        .con
+        {
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            align-items: center;
+
+        }
+        #c1,#c2{
+            margin-left: 130px;
+            margin-top: 20px;
+        }
+
+        .box
+        {
+            height: 100px;
+            width: 100px;
+            border:1px solid white;
+            margin: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            
+        }
+
+        .main2
+        {
+            height: 200px;
+            width: 300px;
+            background-color: aqua;
+            margin-top: 100px;
+            margin-left: 30px;
+        }
+
+        </style>
+</head>
+<body>
+    <h1>Welcome to the color Picker</h1>
+
+    <div class="con">
+        <div id="box1">
+            <div class="main"></div>
+            <input type="color" id="c1" class="c1" oninput="changecolor(this.value)">
+        </div>
+        <div id="box2">
+            <div class="main2"></div>
+
+            <div class="btn" style="display: flex;">    
+                <div class="box" style="background-color: yellow;" onclick="changecolor2('yellow')">Yellow</div>
+                <div class="box" style="background-color: red;" onclick="changecolor2('red')">Red</div>
+                <div class="box" style="background-color: blue;" onclick="changecolor2('blue')">Blue</div>
+                <div class="box" style="background-color: white;" onclick="changecolor2('white')">white</div>
+            </div>
+            
+        </div>
+    </div>
+   
+    
+</body>
+<script>
+    let c1=document.querySelector(".c1")
+
+    function changecolor(val)
+    {
+        console.log(val)
+        let main=document.querySelector(".main")
+        main.style.backgroundColor=val
+    }
+
+
+    function changecolor2(val)
+    {
+        console.log(val)
+        let main=document.querySelector(".main2")
+        main.style.backgroundColor=val
+    }
+</script>
+</html>
