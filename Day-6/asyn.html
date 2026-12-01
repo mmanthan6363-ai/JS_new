@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Hello Manthan</h1>
+
+    <button id="stop">Stop</button>
+</body>
+<script>
+
+//     console.log("Hello")
+//     setTimeout(function()
+// {
+//     console.log("Manthan")
+// },3000)
+// console.log("patel")
+
+
+
+let timeout=setTimeout(function()
+{
+    let name=document.querySelector("h1").innerHTML="Hello Samar"
+
+},5000)
+
+document.getElementById("stop").addEventListener("click",function()
+{
+    clearTimeout(timeout)
+    console.log("Time Stop")
+})
+
+
+
+
+
+
+    
+</script>
+</html>

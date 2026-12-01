@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <img src="" alt="" id="image">
+
+    <button id="result">Click Here</button>
+    <script>
+
+        document.getElementById("result").addEventListener("click",function()
+    {
+
+        let xhr=new XMLHttpRequest()
+
+        xhr.open("get","https://randomuser.me/api/")
+        // console.log("hello")
+        console.log(xhr.readyState)
+
+        xhr.onreadystatechange=function()
+    {
+        console.log(xhr.readyState)
+        console.log(xhr.status)
+
+        if(xhr.readyState==4 && xhr.status==200)
+    {
+        // JSON.parse -> Converts string provided by API to Object
+        // JSON.stringlfy -> Converts Object into String
+        console.log(xhr.responseText) // JSON thi response avse
+        let data=JSON.parse(xhr.responseText) // JSON thi string ma ave to  object ma convert karvu
+        console.log(typeof data) // type check karyo
+        console.log(data) // object(tree)
+        console.log(data.results[0].gender)
+        
+        document.getElementById("image").src=data.results[0].picture.large
+    
+    }
+}
+    xhr.send()
+    })
+        
+    </script>
+</body>
+</html>

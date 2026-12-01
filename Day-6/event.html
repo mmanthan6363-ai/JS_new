@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <ul id="image">
+        <li><img src="final-5.png" width="200" height="100" alt="" id="a"></li>
+        <li ><img src="20250816_220827.jpg" width="200" height="100" alt="" id="b"></li>
+        <li ><img src="20250827_225912.jpg.jpeg" width="200" height="100" alt="" id="c"></li>
+        <li ><img src="20250827_225339.jpg.jpeg" width="200" height="100" alt="" id="d"></li>
+        <li><a href="https://www.google.com">Google</a></li>
+    </ul>
+</body>
+<script>
+
+    // document.getElementById("image").addEventListener('click',function(e)
+    // {
+    //     console.log(e.target.tagName) 
+
+        
+    //     if(e.target.tagName=="IMG")
+    // {
+    //      let remove=e.target.parentNode
+    //       remove.remove()
+    // }
+       
+    // },false)
+
+    document.getElementById("image").addEventListener("click",function()
+{
+    console.log("Image clicked")
+},true)
+
+
+document.getElementById("b").addEventListener("click",function(e)
+{
+    // e.stopPropagation();
+    console.log("b clicked")
+
+},false)
+</script>
+</html>
