@@ -11,19 +11,19 @@
         <li ><img src="20250816_220827.jpg" width="200" height="100" alt="" id="b"></li>
         <li ><img src="20250827_225912.jpg.jpeg" width="200" height="100" alt="" id="c"></li>
         <li ><img src="20250827_225339.jpg.jpeg" width="200" height="100" alt="" id="d"></li>
-        <li><a href="https://www.google.com">Google</a></li>
+        <li><a href="https://www.google.com" id="google">Google</a></li>
     </ul>
 </body>
 <script>
 
-    // document.getElementById("image").addEventListener('click',function(e)
+    // document.getElementById("image").addEventListener('click',function(e) // e thi event male
     // {
-    //     console.log(e.target.tagName) 
+    //     console.log(e.target.tagName)  // target thi li akhu male and tagName thi li ma je tag hase ae male jmake img
 
         
     //     if(e.target.tagName=="IMG")
     // {
-    //      let remove=e.target.parentNode
+    //      let remove=e.target.parentNode // parentNode thi li male
     //       remove.remove()
     // }
        
@@ -32,14 +32,19 @@
     document.getElementById("image").addEventListener("click",function()
 {
     console.log("Image clicked")
-},true)
+},true) // default false ave true kare to pehle ul valu print thay
 
 
 document.getElementById("b").addEventListener("click",function(e)
 {
-    // e.stopPropagation();
+    // e.stopPropagation(); // only b click
     console.log("b clicked")
 
-},false)
+},true)
+
+document.getElementById("google").addEventListener("click",function(e) // e thi event malse
+{
+    e.preventDefault() // aa prebentdefault thi google ni site par ni jase
+})
 </script>
 </html>

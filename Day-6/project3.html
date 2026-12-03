@@ -1,0 +1,231 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz App</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(135deg, #141125, #302052);
+            font-family: Arial, sans-serif;
+        }
+
+        .con {
+            width: 500px;
+            background-color: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+        }
+
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 25px;
+        }
+
+        .header h2 {
+            color: #6c3edb;
+        }
+
+        .question-no {
+            background-color: #eee7ff;
+            color: #6c3edb;
+            padding: 8px 15px;
+            border-radius: 20px;
+        }
+
+        .progress {
+            height: 7px;
+            background-color: #eee;
+            border-radius: 10px;
+            margin-bottom: 30px;
+        }
+
+        .progress-bar {
+            width: 10%;
+            height: 7px;
+            background-color: #8054e8;
+            border-radius: 10px;
+        }
+
+        .question {
+            font-size: 22px;
+            color: #222;
+            margin-bottom: 25px;
+        }
+
+        .option{
+            border: 2px solid #e5e5e5;
+            padding: 15px;
+            border-radius: 10px;
+            margin-bottom: 15px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .option:hover {
+            border-color: #8054e8;
+            background-color: #f5f0ff;
+        }
+
+        .next-btn {
+            width: 100%;
+            padding: 14px;
+            background-color: #8054e8;
+            color: white;
+            border: none;
+            border-radius: 10px;
+            font-size: 17px;
+            margin-top: 15px;
+            cursor: pointer;
+        }
+
+        .next-btn:hover {
+            background-color: #6538ca;
+        }
+
+        .score {
+            text-align: center;
+            margin-top: 20px;
+            color: #777;
+        }
+
+        @media(max-width: 550px) {
+            .con {
+                width: 90%;
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="con">
+
+        <div class="header">
+            <h2>QUIZ TIME</h2>
+            <span class="question-no">Question 1/10</span>
+        </div>
+
+        <div class="progress">
+            <div class="progress-bar"></div>
+        </div>
+
+        <h3 class="question">
+            
+        </h3>
+
+        <div class="option">
+            
+        </div>
+
+        <div class="option">
+            
+        </div>
+
+        <div class="option">
+            
+        </div>
+
+        <div class="option">
+            
+        </div> 
+
+        <button class="next-btn">Next Question →</button>
+
+        <p class="score">Your Score: 0 / 10</p>
+
+    </div>
+
+</body>
+<script>
+
+    let q=document.querySelector(".question")
+    let option=document.querySelectorAll(".option")
+    
+
+
+    async function que()
+    {
+        let f=await fetch("https://opentdb.com/api.php?amount=10&category=18&type=multiple")
+        let json=await f.json()
+        console.log(json)
+
+        // console.log(json.results[0].question)
+
+         q.innerHTML=json.results[0].question
+        let correct=json.results[0].correct_answer
+        console.log(correct)
+        // option.innerHTML=json.results[0].incorrect_answers
+        let incorrect=json.results[0].incorrect_answers
+        // console.log('dfgh',b)
+
+        let a=[...incorrect,correct]
+        console.log(a)
+
+        a.sort(function()
+    {
+        return Math.random()
+    })
+
+
+
+    option.forEach(function(opt,index)
+{
+    opt.innerHTML=a[index]
+})
+
+
+
+let score=parseInt(localStorage.getItem("score"))
+console.log(score)
+
+
+option.forEach(function(num)
+{
+    num.addEventListener("click",function()
+{
+    if(num.innerHTML==correct)
+{
+    alert("Correct")
+    console.log("correct")
+    score++
+    localStorage.setItem("score",score)
+}
+else
+{
+    alert("False")
+    console.log("false")
+}
+
+
+})
+})
+
+
+
+    
+
+        
+       
+        
+    }
+    
+    que()
+</script>
+</html>
